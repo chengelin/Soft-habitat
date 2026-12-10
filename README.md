@@ -1,7 +1,5 @@
 # Soft-habitat model
 
-**仅包含最终模型代码。**本文件夹没有训练队列、绘图、统计分析、数据划分、实验结果或数据文件。
-
 Model-only implementation of the final soft-habitat global–local classifier for 2D binary image classification.
 
 ## Files
